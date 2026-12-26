@@ -1,16 +1,19 @@
-## Hi there 👋
+# Abhijith Kalarikkal
 
-<!--
-**Abhijithkalarikkal7/Abhijithkalarikkal7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Creative Developer & Video Editor** · Calicut, Kerala, India
 
-Here are some ideas to get you started:
+I edit educational videos, podcast clips and short-form stories. When I build for the web, I bring the same questions I ask in the edit room. Where does the eye go first? Does the motion help? What can I cut?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My toolkit
+
+| Work | Tools |
+| --- | --- |
+| Front-end development | HTML · CSS · JavaScript · Vite |
+| Video editing | Premiere Pro · CapCut |
+| Motion graphics | After Effects |
+
+## Currently learning
+
+I’m learning React by breaking layouts into reusable components. I’m especially interested in how typography, spacing and motion can guide someone through a portfolio on a small screen.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/abhijithkalarikkkal777/)
